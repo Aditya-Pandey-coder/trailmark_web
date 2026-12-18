@@ -1,0 +1,237 @@
+<!DOCTYPE html><html lang="en" class="intro"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>TRAILMARK | GPS finds the building. TRAILMARK remembers the way in.</title>
+<link rel="icon" type="image/png" href="assets/logo-mark.png"><meta property="og:title" content="TRAILMARK | Only the first rider should ever get lost"><meta property="og:description" content="GPS finds the building. TRAILMARK remembers the way in. Built by Team Cyprus for the iQOO Builders Cup 2026."><meta property="og:image" content="assets/logo-mark.png"><meta name="theme-color" content="#0B3D1E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap">
+<script>const CONFIG={APK_URL:"",EMAIL:"teamcryptix.official@gmail.com",PHONE:"+918160614229"};
+try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.remove("intro")}catch(e){}</script>
+<style>
+:root{--g:#0B3D1E;--g2:#14532D;--y:#FDB813;--y2:#FFD65A;--cream:#FBF7EA;--ink:#0A1F12;--mut:#4B5E50;--e:cubic-bezier(.76,0,.18,1);--o:cubic-bezier(.2,.8,.2,1);--mark:url(assets/logo-mark.png);color-scheme:light}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:Outfit,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;overflow-x:hidden}
+a{color:inherit}:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.mk{display:block;background:var(--mark) center/contain no-repeat;aspect-ratio:490/500}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+/* intro */
+.op{position:fixed;inset:0;z-index:99;display:none;background:var(--cream)}.intro .op{display:block}
+.bx{position:absolute;inset:calc(50% - 150px) calc(50% - 130px);border:3px solid var(--g);border-radius:34px;background:var(--cream);display:grid;place-items:center;align-content:center;gap:10px;transition:inset 1.05s var(--e),border-radius 1.05s var(--e),border-color .6s .5s;animation:bpop .6s var(--o) both}
+.bx .mk{width:170px;animation:pop .8s .25s var(--o) both;transition:opacity .4s,transform .6s}
+.bx b{font-weight:800;letter-spacing:.14em;font-size:15px;color:var(--g);animation:fade .6s .7s both;transition:opacity .3s}
+.go .op{background:transparent}.go .bx{inset:0;border-radius:0;border-color:transparent}.go .bx .mk{opacity:0;transform:scale(.7)}.go .bx b{opacity:0}
+.done .op{opacity:0;transition:opacity .5s;pointer-events:none}
+@keyframes bpop{from{transform:scale(.6);opacity:0}}@keyframes pop{from{transform:scale(.4) translateY(20px);opacity:0}}@keyframes fade{from{opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(34px)}}
+.hi{animation:rise 1s var(--o) both;animation-delay:calc(var(--d,0)*.11s)}.intro .hi{animation:none;opacity:0}
+/* nav */
+.nv{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:calc(12px + env(safe-area-inset-top,0px)) clamp(16px,4vw,56px) 12px;background:rgba(251,247,234,.97);backdrop-filter:blur(14px);border-bottom:1px solid rgba(11,61,30,.1)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.08em;color:var(--g)}.brand .mk{width:40px}
+.nv ul{display:flex;gap:6px;list-style:none;padding:0;align-items:center}.nv li a{display:block;padding:10px 14px;border-radius:99px;text-decoration:none;font-weight:500}.nv li a:hover{background:rgba(11,61,30,.08)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:99px;font:600 1.05rem Outfit,system-ui,sans-serif;text-decoration:none;border:2px solid var(--g);cursor:pointer;transition:transform .25s var(--o),box-shadow .25s,background .2s}
+.btn-main{background:var(--g);color:var(--cream)}.btn-main:hover{transform:translateY(-3px);box-shadow:0 12px 28px -8px rgba(11,61,30,.6);background:var(--g2)}
+.btn-line{background:transparent;color:var(--g)}.btn-line:hover{background:var(--g);color:var(--cream)}.btn-y{background:var(--y);border-color:var(--y);color:var(--ink)}.btn-y:hover{transform:translateY(-3px);box-shadow:0 12px 28px -8px rgba(253,184,19,.7)}
+.btn[disabled]{opacity:.55;cursor:not-allowed;transform:none;box-shadow:none}.nv .btn{min-height:42px;padding:0 20px;font-size:.95rem}
+/* hero */
+.hero{min-height:100svh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:clamp(20px,4vw,60px);padding:120px clamp(20px,6vw,96px) 80px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:70vw;height:70vw;right:-20vw;top:-25vw;border-radius:50%;background:radial-gradient(circle,rgba(253,184,19,.28),transparent 65%)}
+.pill{display:inline-flex;gap:8px;align-items:center;padding:8px 16px;border-radius:99px;background:var(--g);color:var(--y2);font-weight:600;font-size:.9rem;margin-bottom:22px}.pill i{width:8px;height:8px;border-radius:50%;background:var(--y);animation:pl 1.6s infinite}@keyframes pl{50%{transform:scale(1.8);opacity:.4}}
+h1{font-size:clamp(2.7rem,6.6vw,6rem);line-height:.96;letter-spacing:-.035em;font-weight:800;color:var(--g);text-wrap:balance}
+h1 em{font-style:normal;background:linear-gradient(var(--y),var(--y)) 0 92%/100% .32em no-repeat;padding:0 .05em}
+.lead{font-size:clamp(1.1rem,1.5vw,1.3rem);color:var(--mut);max-width:30em;margin:26px 0 34px}.btns{display:flex;flex-wrap:wrap;gap:14px}
+.stage{position:relative;display:grid;place-items:center;min-height:560px}
+.road{position:absolute;inset:-4% -12%;width:124%;height:108%}.road .dash{animation:dsh 1.4s linear infinite}@keyframes dsh{to{stroke-dashoffset:-60}}
+.phone{position:relative;width:min(100%,300px);aspect-ratio:300/600;background:var(--ink);border-radius:44px;padding:11px;box-shadow:0 50px 90px -30px rgba(11,61,30,.65),0 0 0 2px #1d3a27;animation:fl 6s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-14px) rotate(.6deg)}}
+.scn{position:relative;height:100%;border-radius:34px;background:#fff;overflow:hidden}
+.scr{position:absolute;inset:0;padding:22px 18px;display:flex;flex-direction:column;gap:12px;opacity:0;transform:translateX(30px);transition:.5s var(--o);pointer-events:none}.scr.on{opacity:1;transform:none}
+.scr small{font-weight:600;color:var(--mut)}.tw{position:relative;border-radius:18px;background:#DDEBD9;display:grid;place-items:center;padding:16px;flex:1;max-height:240px}.tw svg{width:62%;color:var(--g)}
+.tw span{position:absolute;top:50%;left:50%;transform:translate(-50%,-30%);background:var(--ink);color:#fff;font-weight:700;font-size:.8rem;padding:4px 14px;border-radius:4px;letter-spacing:.05em}
+.turn{display:flex;gap:12px;align-items:center;font-weight:700;font-size:1.1rem;line-height:1.15}.turn i{flex:none;width:50px;height:50px;border-radius:50%;background:var(--y);display:grid;place-items:center;font-style:normal;font-size:1.5rem}
+.ok{margin-top:auto;text-align:center;padding:14px;border-radius:99px;background:#1F8A4C;color:#fff;font-weight:700}.ok.no{background:#C93A3A}.ok.q{background:var(--y);color:var(--ink)}
+.cam{flex:1;border-radius:18px;background:linear-gradient(160deg,#25402d,#0b1a10);position:relative;overflow:hidden}.cam:after{content:"";position:absolute;inset:18px;border:2px dashed var(--y);border-radius:12px;animation:pl 1.6s infinite}
+.shut{align-self:center;width:58px;height:58px;border-radius:50%;border:5px solid var(--g);background:var(--y)}
+.wave{display:flex;gap:4px;align-items:center;height:26px}.wave i{width:5px;border-radius:3px;background:var(--g);animation:wv 1s ease-in-out infinite;height:100%}.wave i:nth-child(2n){animation-delay:.2s}.wave i:nth-child(3n){animation-delay:.45s}@keyframes wv{50%{transform:scaleY(.25)}}
+.chip{position:absolute;background:#fff;border-radius:18px;padding:12px 16px;font-weight:600;box-shadow:0 18px 40px -14px rgba(11,61,30,.45);display:flex;gap:10px;align-items:center;font-size:.95rem;animation:fl 5s ease-in-out infinite}.chip b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#1F8A4C;color:#fff}
+.c1{left:-4%;top:14%}.c2{right:-4%;bottom:12%;animation-delay:-2s}.c2 b{background:var(--y);color:var(--ink)}
+.mq{background:var(--y);color:var(--g);overflow:hidden;white-space:nowrap;font-weight:800;font-size:clamp(1.1rem,2.2vw,1.7rem);padding:16px 0;letter-spacing:.03em}.mq div{display:inline-block;animation:mqa 28s linear infinite}.mq span{margin:0 28px}@keyframes mqa{to{transform:translateX(-50%)}}
+/* sections */
+section{padding:clamp(64px,10vw,130px) clamp(20px,6vw,96px)}.k{font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.8rem;color:var(--g2);margin-bottom:14px;display:flex;gap:10px;align-items:center}.k:before{content:"";width:30px;height:3px;background:var(--y);border-radius:2px}
+h2{font-size:clamp(2rem,4.6vw,3.8rem);line-height:1.02;letter-spacing:-.03em;font-weight:800;color:var(--g);max-width:16em;margin-bottom:26px;text-wrap:balance}
+.dk{background:var(--g);color:var(--cream);position:relative;overflow:hidden}.dk:before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 85% 0,rgba(253,184,19,.16),transparent),radial-gradient(40% 40% at 0 100%,rgba(255,255,255,.07),transparent)}.dk>*{position:relative}.dk h2{color:#fff}.dk .k{color:var(--y2)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(28px,5vw,70px);align-items:center}
+.quote{font-size:clamp(1.8rem,3.6vw,3rem);font-weight:700;line-height:1.1;letter-spacing:-.02em;border-left:6px solid var(--y);padding-left:22px;margin-bottom:28px}
+.big{font-size:clamp(4rem,10vw,8rem);font-weight:800;color:var(--y);line-height:.9;letter-spacing:-.04em}.src{font-size:.85rem;opacity:.7;margin-top:14px}
+.dg{width:100%;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:28px;padding:20px}.dg text{font:700 15px Outfit,system-ui,sans-serif;fill:#fff}.dg .q{animation:pl 2s infinite;transform-origin:center;transform-box:fill-box}
+.how{display:grid;grid-template-columns:1fr 330px;gap:clamp(30px,6vw,90px);align-items:center}.sts{display:grid;gap:12px}
+.st{all:unset;box-sizing:border-box;cursor:pointer;padding:22px 26px;border-radius:24px;border:2px solid rgba(11,61,30,.14);position:relative;overflow:hidden;transition:.3s var(--o);display:block}.st:focus-visible{outline:3px solid var(--y)}
+.st h3{font-size:1.4rem;font-weight:800;color:var(--g)}.st h3 span{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--y);margin-right:10px;font-size:1rem}.st p{color:var(--mut);max-height:0;opacity:0;overflow:hidden;transition:.4s var(--o);max-width:34em}
+.st.on{background:#fff;border-color:var(--g);box-shadow:0 20px 40px -22px rgba(11,61,30,.5);transform:translateX(8px)}.st.on p{max-height:120px;opacity:1;margin-top:8px}.st.on:after{content:"";position:absolute;left:0;bottom:0;height:4px;background:var(--y);animation:pg 4.5s linear}@keyframes pg{from{width:0}to{width:100%}}
+.off{margin-top:22px;padding:18px 22px;border-radius:20px;background:var(--g);color:#fff;font-weight:600}
+.tri{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:22px}
+.cd{background:#fff;border:2px solid rgba(11,61,30,.12);border-radius:28px;padding:22px;transition:.35s var(--o)}.cd:hover{transform:translateY(-8px);box-shadow:0 30px 50px -28px rgba(11,61,30,.55)}.cd h3{font-size:1.5rem;font-weight:800;color:var(--g);margin:14px 0 4px}.cd p{color:var(--mut)}
+.cd .tw{max-height:190px;margin-bottom:6px}.cd.r{border-color:#1F8A4C}.cd.w{border-color:#C93A3A}.cd.u{border-color:var(--y)}
+.tbl{width:100%;border-collapse:separate;border-spacing:0 10px}.tbl th{text-align:left;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--y2);padding:0 18px}.tbl td{padding:18px;background:rgba(255,255,255,.08)}.tbl td:first-child{border-radius:18px 0 0 18px;font-weight:700}.tbl td:last-child{border-radius:0 18px 18px 0;background:var(--y);color:var(--ink);font-weight:800}.tbl-w{overflow-x:auto}
+.usp{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.usp b{padding:12px 20px;border-radius:99px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25)}
+.gr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px}.gr .cd{padding:26px}.ic{width:54px;height:54px;border-radius:18px;background:var(--y);display:grid;place-items:center;font-size:1.6rem}
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-top:30px}.bl{background:var(--g);color:#fff;border-radius:28px;padding:30px}.bl .big{font-size:4.2rem}
+.pu{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.pu b{background:#fff;color:var(--g);padding:10px 16px;border-radius:99px;font-size:.95rem}
+.tm .cd{text-align:center}.av{width:84px;height:84px;margin:0 auto 6px;border-radius:50%;background:var(--g);color:var(--y);display:grid;place-items:center;font-weight:800;font-size:1.8rem}.tm small{display:block;font-weight:600;color:var(--g2)}
+.get{min-height:60px;font-size:1.15rem}.ol{display:grid;gap:10px;margin-top:6px;counter-reset:c;list-style:none;padding:0}.ol li{counter-increment:c;display:flex;gap:14px;align-items:center;padding:14px 18px;background:rgba(255,255,255,.1);border-radius:18px}.ol li:before{content:counter(c);display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:50%;background:var(--y);color:var(--ink);font-weight:800}
+footer{background:var(--ink);color:#cfe0d3;padding:56px clamp(20px,6vw,96px)}footer .brand{color:#fff;margin-bottom:14px}footer .mk{background-color:var(--cream);border-radius:12px;padding:4px;background-origin:content-box}footer a{display:inline-block;margin:6px 22px 6px 0}
+/* subpages */
+.page{padding:130px clamp(20px,6vw,96px) 90px;min-height:80vh}.page h1{font-size:clamp(2.2rem,5vw,4rem);margin-bottom:20px}.page h2{font-size:1.5rem;margin:40px 0 6px;color:var(--g)}
+input,select,textarea{font:inherit;width:100%;min-height:52px;padding:12px 16px;border:2px solid rgba(11,61,30,.25);border-radius:16px;background:#fff;color:var(--ink)}input:focus,textarea:focus,select:focus{outline:none;border-color:var(--g);box-shadow:0 0 0 4px rgba(253,184,19,.45)}
+label{display:block;font-weight:600;margin-top:18px}fieldset{border:0;padding:0;margin-top:18px}legend{font-weight:600}fieldset label{display:inline-flex;align-items:center;gap:4px;margin:0 8px 0 0;min-height:44px}fieldset input{width:20px;min-height:20px}.err{color:#B42318;display:block;min-height:1.2em}.hp{position:absolute;left:-9999px}[hidden]{display:none!important}
+details{border-bottom:2px solid rgba(11,61,30,.12);max-width:820px}summary{cursor:pointer;padding:18px 0;font-weight:700;font-size:1.1rem;color:var(--g);min-height:44px}details p{padding-bottom:18px;color:var(--mut)}.page a{color:var(--g2);font-weight:600}.page .btn{color:var(--cream)}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s var(--o),transform .9s var(--o)}.rv.in{opacity:1;transform:none}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:100px}.stage{min-height:520px}.how{grid-template-columns:1fr}.nv li:not(:last-child){display:none}.brand span{font-size:.9rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv,.hi{opacity:1;transform:none}}
+
+/* rope + team poster */
+#ropeCanvas{position:fixed;top:0;left:0;width:140px;height:100vh;z-index:100;pointer-events:none;transition:opacity .8s .2s}.intro #ropeCanvas{opacity:0}
+.nv{padding-left:clamp(130px,11vw,170px)}
+.poster{position:fixed;top:0;left:0;width:100%;height:82vh;min-height:520px;z-index:50;background:radial-gradient(circle at 50% 0,#17612F 0%,#0B3D1E 38%,#03140A 100%);color:#fff;transform:translateY(-100%);transition:transform .85s cubic-bezier(.34,1.4,.64,1);box-shadow:0 30px 70px rgba(0,0,0,.55);border-bottom:3px solid var(--y);display:flex;flex-direction:column;justify-content:center;align-items:center;padding:56px clamp(20px,6vw,80px) 40px;overflow-y:auto;overflow-x:hidden}
+.poster.open{transform:none}.poster:before{content:"";position:absolute;inset:0;background:radial-gradient(40% 50% at 85% 100%,rgba(253,184,19,.18),transparent),repeating-radial-gradient(circle at 15% 110%,transparent 0 38px,rgba(255,255,255,.035) 39px 40px);pointer-events:none}
+.poster>*{position:relative}.poster:after{content:"";position:absolute;left:0;right:0;bottom:14px;height:6px;background:repeating-linear-gradient(90deg,var(--y) 0 26px,transparent 26px 60px);opacity:.85}
+.ph-h{text-align:center;margin-bottom:34px}.ph-h span{display:block;text-transform:uppercase;letter-spacing:.2em;font-size:.78rem;font-weight:700;color:var(--y2);margin-bottom:10px}.ph-h h2{color:#fff;margin:0 auto;font-size:clamp(2rem,4.6vw,3.6rem)}
+.tg{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;width:100%;max-width:1100px}
+.tc{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:26px;padding:30px 22px;text-align:center;backdrop-filter:blur(8px);transition:transform .3s var(--o),border-color .3s}.tc:hover{transform:translateY(-8px);border-color:var(--y)}
+.ph{--pos:50% 50%;position:relative;width:min(170px,100%);aspect-ratio:1;margin:0 auto 18px;border-radius:50%;padding:5px;background:conic-gradient(var(--y),#fff6,var(--y),#fff6,var(--y));box-shadow:0 18px 40px -12px rgba(0,0,0,.7)}
+.ph>span,.ph>img{position:absolute;inset:5px;width:calc(100% - 10px);height:calc(100% - 10px);border-radius:50%}.ph>span{display:grid;place-items:center;background:#0B3D1E;color:var(--y);font-weight:800;font-size:3rem}
+.ph>img{object-fit:cover;object-position:var(--pos);background:#0B3D1E;display:none}.ph.has>img{display:block}
+.tc h3{font-size:1.45rem;font-weight:800}.tc small{display:inline-block;margin:6px 0 10px;padding:4px 14px;border-radius:99px;background:var(--y);color:var(--ink);font-weight:700;font-size:.8rem}.tc p{color:#cfe3d4;font-size:.98rem}
+.pst{margin-top:26px;color:#a9c4b0;font-size:.85rem;text-align:center;max-width:46em}.px{position:absolute!important;top:16px;right:18px;width:46px;height:46px;border-radius:50%;border:2px solid rgba(255,255,255,.3);background:rgba(0,0,0,.25);color:#fff;font-size:1.3rem;cursor:pointer}.px:hover{background:var(--y);color:var(--ink)}
+@media(max-width:900px){.nv{padding-left:105px}.tg{grid-template-columns:1fr;gap:14px}.tc{display:grid;grid-template-columns:84px 1fr;gap:4px 16px;text-align:left;padding:16px;align-items:center}.ph{width:84px;margin:0;grid-row:span 3}.ph>span{font-size:1.6rem}.poster{justify-content:flex-start;padding-top:64px}.ph-h{margin-bottom:20px}.tc small{justify-self:start}}
+@media(max-width:520px){.brand span{display:none}}
+.lk{display:flex;gap:8px;justify-content:center;margin-top:14px;flex-wrap:wrap}.lk a{background:#0a0a0a;color:#fff;text-decoration:none;font-weight:700;font-size:.85rem;padding:9px 18px;border-radius:99px;border:1px solid rgba(255,255,255,.28);transition:.25s var(--o)}.lk a:hover{border-color:var(--y);transform:translateY(-2px);box-shadow:0 8px 18px -6px #000}.lk a:visited{color:#fff}
+#ropeCanvas{left:auto!important;right:0}.nv{padding-left:clamp(16px,4vw,56px)!important;padding-right:clamp(130px,11vw,170px)}.px{right:auto!important;left:18px}
+@media(max-width:900px){.nv{padding-right:105px}.lk{justify-content:flex-start}}
+.scr.sh{padding:0;background:#EEF1EC}.scr.sh img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}.phone{aspect-ratio:300/640}.poster{box-shadow:none}.poster.open{box-shadow:0 30px 70px rgba(0,0,0,.55)}
+.intro,.intro body{overflow:hidden;height:100%}
+.nv li a.btn{display:inline-flex;align-items:center;justify-content:center;padding:0 20px;min-height:42px}
+@media(max-width:900px){.hero{padding-top:150px}.stage{min-height:0;margin-top:10px}}
+@media(max-width:520px){.chip{display:none}section{padding-left:20px;padding-right:20px}.pill{font-size:.8rem}}
+@media(max-width:900px){.ph-h{padding:0 64px 0 56px}}
+.nv{transition:opacity .7s}.hero:before{transition:opacity .9s}.intro .nv,.intro .hero:before{opacity:0}.intro.done .nv,.intro.done .hero:before{opacity:1}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="tw" viewBox="0 0 100 130"><rect x="14" y="6" width="72" height="124" rx="4" fill="#fff" stroke="currentColor" stroke-width="3"/><g fill="#B9CDB8"><rect x="26" y="18" width="14" height="14"/><rect x="48" y="18" width="14" height="14"/><rect x="70" y="18" width="10" height="14"/><rect x="26" y="40" width="14" height="14"/><rect x="48" y="40" width="14" height="14"/><rect x="70" y="40" width="10" height="14"/></g><rect x="38" y="92" width="24" height="38" fill="currentColor"/></symbol></svg>
+<div class="op" aria-hidden="true"><div class="bx"><i class="mk"></i><b>TRAILMARK</b></div></div>
+<canvas id="ropeCanvas" aria-hidden="true"></canvas>
+<section class="poster" id="poster" aria-label="Team Cyprus" aria-hidden="true" inert><button class="px" id="px" aria-label="Close team poster">✕</button><div class="ph-h"><span>Team Cyprus · iQOO Builders Cup 2026</span><h2>Three builders. One trail.</h2></div><div class="tg"><article class="tc"><div class="ph" data-k="kunal"><span>K</span><img alt="Kunal Jha" loading="eager"></div><div><h3>Kunal Jha</h3><small>Backend and AI</small><p>Sign reading, photo matching and thresholds.</p><div class="lk"><a href="https://github.com/kunal-jha-17" target="_blank" rel="noopener noreferrer" aria-label="Kunal Jha on GitHub">GitHub</a><a href="https://www.linkedin.com/in/kunaljha17/" target="_blank" rel="noopener noreferrer" aria-label="Kunal Jha on LinkedIn">LinkedIn</a></div></div></article><article class="tc"><div class="ph" data-k="aditya"><span>A</span><img alt="Aditya Pandey" loading="eager"></div><div><h3>Aditya Pandey</h3><small>Frontend and UI/UX</small><p>Record, follow and check screens.</p><div class="lk"><a href="https://github.com/Aditya-Pandey-coder" target="_blank" rel="noopener noreferrer" aria-label="Aditya Pandey on GitHub">GitHub</a><a href="https://www.linkedin.com/in/aditya-pandey-892356425/" target="_blank" rel="noopener noreferrer" aria-label="Aditya Pandey on LinkedIn">LinkedIn</a></div></div></article><article class="tc"><div class="ph" data-k="gaurav"><span>G</span><img alt="Gaurav Sandeep Soni" loading="eager"></div><div><h3>Gaurav Sandeep Soni</h3><small>Frontend</small><p>Offline storage, transfer, voice and timing.</p><div class="lk"><a href="https://github.com/ggaauurraavv0789" target="_blank" rel="noopener noreferrer" aria-label="Gaurav Sandeep Soni on GitHub">GitHub</a><a href="https://www.linkedin.com/in/gaurav-soni-52971b41a/" target="_blank" rel="noopener noreferrer" aria-label="Gaurav Sandeep Soni on LinkedIn">LinkedIn</a></div></div></article></div><p class="pst">Android stack: Kotlin, CameraX, ML Kit, MediaPipe, Room and Nearby Connections. No server needed for the prototype.</p></section>
+<header class="nv"><a class="brand" href="#/" aria-label="TRAILMARK home"><i class="mk"></i><span>TRAILMARK</span></a><ul><li><a href="#/">Home</a></li><li><a href="#how">How it works</a></li><li><a href="#" data-team>Team</a></li><li><a href="#/faq">FAQ</a></li><li><a href="#/contact">Contact</a></li><li><a class="btn btn-main" href="#download">Get the app</a></li></ul></header>
+
+<div id="view-home">
+<header class="hero"><div><div class="pill hi" style="--d:1"><i></i>iQOO Builders Cup 2026 · Productivity</div>
+<h1 class="hi" style="--d:2">Only the first rider should <em>ever get lost.</em></h1>
+<p class="lead hi" style="--d:3">One rider’s walk becomes a photo trail from the society gate to the right tower’s lift. Every rider after that follows it on an ordinary phone, even offline.</p>
+<div class="btns hi" style="--d:4"><a class="btn btn-main" href="#download">Download the app →</a><a class="btn btn-line" href="#how">See how it works</a></div></div>
+<div class="stage hi" style="--d:3"><svg class="road" viewBox="0 0 600 640" aria-hidden="true"><path d="M-40 600C120 470 330 610 450 470S660 330 590 120" fill="none" stroke="#0B3D1E" stroke-width="70" stroke-linecap="round"/><path class="dash" d="M-40 600C120 470 330 610 450 470S660 330 590 120" fill="none" stroke="#FDB813" stroke-width="7" stroke-dasharray="26 34" stroke-linecap="round"/></svg>
+<div class="phone"><div class="scn">
+<div class="scr on sh"><img src="assets/app-home.jpg" alt="TRAILMARK app home screen: Find the right tower, first time" width="310" height="821"></div></div></div>
+<div class="chip c1"><b>✓</b>Right way</div><div class="chip c2"><b>⌁</b>Works offline</div></div></header>
+<div class="mq" aria-hidden="true"><div><span>GPS finds the building.</span><span>★</span><span>TRAILMARK remembers the way in.</span><span>★</span><span>GPS finds the building.</span><span>★</span><span>TRAILMARK remembers the way in.</span><span>★</span><span>GPS finds the building.</span><span>★</span><span>TRAILMARK remembers the way in.</span><span>★</span><span>GPS finds the building.</span><span>★</span><span>TRAILMARK remembers the way in.</span><span>★</span></div></div>
+
+<section class="dk"><div class="two"><div class="rv"><div class="k">The problem</div><div class="quote" lang="hi-Latn">“Sir, location pe hoon, kahan aana hai?”</div><div class="big">Last 100 m</div><p style="font-size:1.2rem;margin-top:14px;max-width:26em">Almost all of the close to 140 drivers TomTom interviewed, in more than 15 countries, called this the toughest part of a delivery.</p><p class="src">Source: TomTom driver research, 2023</p></div>
+<div class="dg rv" role="img" aria-label="The map shows the gate; the rider faces Tower A, B or C"><svg viewBox="0 0 420 340"><path d="M40 170H140" stroke="#FDB813" stroke-width="6" stroke-dasharray="4 12" stroke-linecap="round"/><circle cx="160" cy="170" r="24" fill="#FDB813"/><circle cx="160" cy="170" r="8" fill="#0B3D1E"/><text x="132" y="218">Gate</text><g stroke="#fff" stroke-opacity=".5" stroke-width="3" stroke-dasharray="8 8"><path d="M190 160L300 60"/><path d="M190 170H300"/><path d="M190 180L300 280"/></g><g fill="#B9CDB8"><rect x="310" y="30" width="46" height="62" rx="4"/><rect x="310" y="139" width="46" height="62" rx="4"/><rect x="310" y="248" width="46" height="62" rx="4"/></g><text x="364" y="66">A?</text><text x="364" y="175" class="q">B?</text><text x="364" y="284">C?</text><text x="14" y="150" style="font-size:13px;opacity:.7">What the map shows</text></svg></div></div>
+<div class="stat rv" style="margin-top:60px"><div><div class="big" data-n="38">0</div><p style="font-size:1.1rem">days worked in 2025 by an average Zomato delivery partner. Little time to learn each building, so every new rider starts from zero.</p><p class="src">Source: Zomato figures reported by Business Today, January 2026</p></div><div><p style="font-size:1.25rem;font-weight:600">Riders end up searching, standing at the wrong tower and calling the customer. What one rider learns is lost.</p></div></div></section>
+
+<section id="how"><div class="k rv">How it works</div><h2 class="rv">One walk guides every rider after.</h2>
+<div class="how"><div class="sts rv">
+<button class="st"><h3><span>1</span>Record</h3><p>A rider or guard takes 4 to 5 photos from the gate to a tower’s lift and marks each turn.</p></button>
+<button class="st"><h3><span>2</span>Follow</h3><p>Each step is a photo, an arrow and a voice in Hindi or English, including which lift to use.</p></button>
+<button class="st"><h3><span>3</span>Check</h3><p>Point the camera and the phone says right way, wrong way or not sure.</p></button>
+<button class="st"><h3><span>4</span>Repair</h3><p>A sign has changed? One rider adds a photo, a second confirms it, and the trail is fixed.</p></button>
+<div class="off">The trail downloads with the order, so following it needs no GPS or internet.</div></div>
+<div class="stage rv" style="min-height:0"><div class="phone" style="animation:none"><div class="scn" id="demo"><div class="scr sh"><img src="assets/app-record.jpg" alt="Record a trail screen" width="310" height="667"></div><div class="scr sh"><img src="assets/app-follow.jpg" alt="Turn right now: live radar following a trail" width="310" height="667"></div><div class="scr sh"><img src="assets/app-gps.jpg" alt="GPS test screen showing GPS ready" width="310" height="667"></div><div class="scr sh"><img src="assets/app-trail.jpg" alt="Trail details with Follow this trail and Share this trail" width="310" height="667"></div></div></div></div></div></section>
+
+<section class="dk"><div class="k rv">The phone checks every turn</div><h2 class="rv">Right way. Wrong way. Not sure. It never bluffs.</h2>
+<div class="tri rv"><div class="cd r"><div class="tw"><svg><use href="#tw"/></svg><span>TOWER B</span></div><h3>✓ Right way</h3><p>It reads the sign this step expects.</p></div><div class="cd w"><div class="tw"><svg><use href="#tw"/></svg><span>TOWER A</span></div><h3>✕ Wrong way</h3><p>The sign names a different tower.</p></div><div class="cd u"><div class="tw"><svg><use href="#tw"/></svg><span>?</span></div><h3>? Not sure</h3><p>No clear match, so it asks for another sign.</p></div></div>
+<div class="usp rv"><b>Camera</b><b>Sign reading</b><b>Photo matching</b><b>Voice</b><b>Offline</b></div><p class="src">Planned design: on-device text recognition first, image matching second.</p></section>
+
+<section><div class="k rv">Why TRAILMARK stands out</div><h2 class="rv">One walk. No blueprints. No special hardware.</h2>
+<div class="dk rv" style="border-radius:32px;padding:clamp(18px,3vw,36px)"><div class="tbl-w"><table class="tbl"><tr><th>Already out there</th><th>What it relies on</th><th>TRAILMARK</th></tr><tr><td>Amazon smart glasses</td><td>Special glasses for Amazon’s own drivers</td><td>An ordinary Android phone</td></tr><tr><td>Grab Indoor Maps</td><td>Blueprints supplied by each mall</td><td>One walk, no blueprints</td></tr><tr><td>Origo</td><td>Your own earlier walk</td><td>Guides someone who has never been there</td></tr><tr><td>Calling the customer</td><td>The resident explains, every time</td><td>No work for residents</td></tr></table></div><div class="usp"><b>Checks every turn</b><b>Repaired by riders</b><b>Works without signal</b></div></div>
+<p class="src" style="color:var(--mut)">Sources: Amazon and Grab company pages; iQOO City Battles results (Origo)</p></section>
+
+<section style="background:#F2ECD6"><div class="k rv">Privacy by design</div><h2 class="rv">One trail serves a whole tower.</h2><p class="rv" style="font-size:1.2rem;font-weight:600;color:var(--g);margin:-10px 0 26px">10 towers, 1 gate = 10 trails. Not one trail for every flat.</p>
+<div class="gr rv"><div class="cd"><div class="ic">🛗</div><h3>Shared areas only</h3><p>Trails stop at the lift.</p></div><div class="cd"><div class="ic">🏠</div><h3>No personal data</h3><p>No names or flat numbers are stored in a trail.</p></div><div class="cd"><div class="ic">🔑</div><h3>Active orders only</h3><p>Opens only for a rider with an active order.</p></div><div class="cd"><div class="ic">🗑</div><h3>Society in control</h3><p>The society gives permission and can delete a trail.</p></div></div></section>
+
+<section><div class="k rv">Roadmap</div><h2 class="rv">Start with one society, then scale.</h2>
+<div class="gr rv"><div class="cd"><div class="ic">1</div><h3>Pilot</h3><p>One housing society or a local courier with its own riders.</p></div><div class="cd"><div class="ic">2</div><h3>Prove</h3><p>Compare deliveries with and without a trail.</p></div><div class="cd"><div class="ic">₹</div><h3>Charge</h3><p>Delivery companies pay for each delivery that uses a trail.</p></div></div>
+<div class="stat rv"><div class="bl"><div class="big" style="font-size:4.2rem">Up to 20.4%</div><p>less time looking for a restaurant with Grab’s indoor mall maps. Indoor guidance can save time. We will test it in Indian societies.</p><p class="src">Grab company page. Its figure covers malls in Southeast Asia and is not our result.</p></div><div><h3 style="font-size:1.5rem;color:var(--g)">What we will measure</h3><div class="pu"><b>Time from gate to door</b><b>Calls to the customer</b><b>Wrong turns</b><b>False camera checks</b></div></div></div></section>
+
+
+
+<section id="download"><div class="two"><div class="rv"><div class="k">Try the prototype</div><h2>Get the first trail on your phone.</h2><button class="btn btn-main get" id="get">Download for Android</button><p id="other" hidden style="margin-top:14px">Open this page on an Android phone to install.<br><button class="btn btn-line get" id="copy" style="margin-top:10px">Copy link</button></p></div>
+<ol class="ol rv" style="color:var(--cream)"><li style="background:var(--g)">Tap Download.</li><li style="background:var(--g)">Open the file.</li><li style="background:var(--g)">If Android asks, allow your browser to install apps, then tap Install.</li></ol></div></section>
+</div>
+<div id="view-faq" hidden><main class="page"><h1>Questions and answers</h1><label for="q">Search the questions</label><input id="q" type="search" style="max-width:780px"><p id="none" hidden>No match. Ask us on the <a href="#/contact">Contact page</a>.</p><h2>The idea</h2><details open><summary>1. What is TRAILMARK?</summary><p>An Android app that guides delivery riders from a society&#x27;s gate to the right tower, on paths that people have walked and checked.</p></details><details><summary>2. What problem does it solve?</summary><p>Maps usually bring a rider to the gate. Finding the right tower inside still means asking a guard or calling the customer, and the next rider starts from zero.</p></details><details><summary>3. Who is it for?</summary><p>We are starting with stores and kitchens that have their own delivery riders. Riders from any delivery app can use it too.</p></details><details><summary>4. Why not just use Google Maps?</summary><p>Use both. Google Maps is excellent on roads, so TRAILMARK opens it for the ride to the gate. We take over inside, where paths are often missing from maps.</p></details><details><summary>5. Do delivery companies already do this?</summary><p>Some large companies learn paths for their own riders. TRAILMARK is for riders of any company, and a new place can be useful after one checked walk.</p></details><h2>How it works</h2><details><summary>6. What does the rider see?</summary><p>A radar with their live position, the path to follow and voice directions. If they get confused, a photo or short clip shows the exact spot.</p></details><details><summary>7. What happens when GPS is weak?</summary><p>Phone GPS is less accurate near tall buildings and unreliable inside them. So the radar stops at the tower entrance, and a short clip shows the way to the lift.</p></details><details><summary>8. What if a path is blocked by roadwork?</summary><p>A rider reports it and someone nearby confirms it. Riders are then shown another known path. If there isn&#x27;t one, the app says so instead of guessing.</p></details><details><summary>9. Does it need internet?</summary><p>A saved trail can be followed without internet. Google Maps, sign-in and sending reports need a connection.</p></details><details><summary>10. Where is AI used?</summary><p>AI checks whether a recorded clip clearly shows the place it should, such as the right tower board. If it isn&#x27;t sure, it says so. A person still has to confirm the path.</p></details><h2>Trust and privacy</h2><details><summary>11. Can someone create a fake path for points?</summary><p>We make it difficult. Walks are recorded live, gallery uploads are not allowed, and unusual movement is flagged. Points stay locked until a second person, chosen by the app, reaches the same tower.</p></details><details><summary>12. Do you store customers&#x27; addresses?</summary><p>Trails end at the tower, not at a flat. We don&#x27;t store customers&#x27; names or flat numbers in a trail.</p></details><details><summary>13. Can a rider mark a home as unsafe?</summary><p>No. Riders can report hazards on a path, such as an open pit or no lighting. They cannot rate a home or the people in it.</p></details><details><summary>14. Does it push riders to go faster?</summary><p>No. The aim is fewer lost minutes, not faster riding. There is no countdown timer.</p></details><h2>Business</h2><details><summary>15. How will it earn money?</summary><p>Riders use it free. We plan to charge stores and delivery companies for using checked paths. We will set a price after a pilot.</p></details><details><summary>16. How can it grow?</summary><p>We start with one store and the societies it serves most, then add nearby stores and then a city. Every checked path helps the riders who come later.</p></details><details><summary>17. What do riders earn?</summary><p>Riders collect points for useful, confirmed work. Points have no cash value in this prototype. We plan to discuss rewards with partners.</p></details><h2>The app</h2><details><summary>18. Which phones does it work on?</summary><p>It is built for Android phones with GPS and a camera. It is not made for iPhone yet.</p></details><details><summary>19. Why does Android warn me when I install it?</summary><p>The prototype is not on the Play Store yet, so Android asks for your permission first. Install it only from this website.</p></details><details><summary>20. Is it finished?</summary><p>No, it is a working prototype. We will share test results only after we have measured them.</p></details></main></div>
+
+<div id="view-contact" hidden><main class="page"><h1>Tell us what you think.</h1><div class="split"><div><p><a href="tel:+918160614229">+91 81606 14229</a></p><p><a href="mailto:teamcryptix.official@gmail.com">teamcryptix.official@gmail.com</a></p></div>
+<form id="f" novalidate><label for="n">Name</label><input id="n" name="name" autocomplete="name"><span class="err"></span><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email"><span class="err"></span><label for="r">I am a</label><select id="r" name="role"><option>Evaluator</option><option>Delivery rider</option><option>Society or store</option><option>Other</option></select><fieldset><legend>Rating (optional)</legend><label><input type="radio" name="rating" value="1">1</label><label><input type="radio" name="rating" value="2">2</label><label><input type="radio" name="rating" value="3">3</label><label><input type="radio" name="rating" value="4">4</label><label><input type="radio" name="rating" value="5">5</label></fieldset><label for="m">Your review or question</label><textarea id="m" name="message" rows="5" maxlength="1000"></textarea><span class="err"></span><input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true"><p><button class="btn btn-main get">Send</button></p><p>We use your details only to reply. The form is delivered by FormSubmit.</p><p id="s" role="status"></p></form></div></main></div>
+
+<footer><a class="brand" href="#/"><i class="mk"></i><span>TRAILMARK</span></a><p style="font-size:1.2rem;font-weight:700;color:#fff;max-width:22em">GPS finds the building. TRAILMARK remembers the way in.</p><p style="margin-top:12px"><a href="#/">Home</a><a href="#/faq">FAQ</a><a href="#/contact">Contact</a><a href="mailto:teamcryptix.official@gmail.com">teamcryptix.official@gmail.com</a></p><p style="opacity:.7">Built by Team Cyprus (Aditya Pandey, Kunal Jha, Gaurav Sandeep Soni) for the iQOO Builders Cup, India Edition, 2026.</p></footer>
+<script>
+const $=s=>document.querySelector(s),R=document.documentElement;
+(()=>{if(!R.classList.contains("intro"))return;
+const end=()=>{R.classList.add("done");setTimeout(()=>R.classList.remove("intro","go","done"),550)};
+const t=[setTimeout(()=>R.classList.add("go"),2100),setTimeout(end,3250)];
+addEventListener("pointerdown",()=>{if(!R.classList.contains("intro"))return;t.forEach(clearTimeout);end()},{once:true})})();
+addEventListener("pageshow",e=>{if(e.persisted)location.reload()});
+const route=()=>{const h=location.hash,v=h==="#/faq"?"faq":h==="#/contact"?"contact":"home";
+for(const n of["home","faq","contact"])$("#view-"+n).hidden=n!==v;
+document.title={home:"TRAILMARK | GPS finds the building. TRAILMARK remembers the way in.",faq:"FAQ | TRAILMARK",contact:"Contact | TRAILMARK"}[v];
+if(h.startsWith("#/")||!h)scrollTo({top:0,behavior:"instant"});else $(h)?.scrollIntoView()};
+addEventListener("hashchange",route);route();
+let si=0,tm;const st=[...document.querySelectorAll(".st")],sc=[...document.querySelectorAll("#demo .scr")];
+const setS=i=>{si=i;st.forEach((e,j)=>e.classList.toggle("on",j==i));sc.forEach((e,j)=>e.classList.toggle("on",j==i));clearInterval(tm);tm=setInterval(()=>setS((si+1)%4),4500)};
+st.forEach((e,i)=>e.onclick=()=>setS(i));setS(0);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add("in");io.unobserve(e.target);
+e.target.querySelectorAll("[data-n]").forEach(c=>{const n=+c.dataset.n;let k=0;const f=()=>{k+=n/40;c.textContent=Math.min(n,Math.round(k));if(k<n)requestAnimationFrame(f)};f()})}),{threshold:.15});
+document.querySelectorAll(".rv").forEach(e=>io.observe(e));
+const get=$("#get");if(!CONFIG.APK_URL){get.textContent="App coming soon";get.disabled=true}else get.onclick=()=>location.href=CONFIG.APK_URL;
+if(!/Android/i.test(navigator.userAgent)){$("#other").hidden=false;if(CONFIG.APK_URL)get.hidden=true}
+$("#copy").onclick=e=>navigator.clipboard.writeText(location.href.split("#")[0]).then(()=>e.target.textContent="Link copied",()=>e.target.textContent="Copy it from the address bar");
+$("#q").oninput=e=>{const k=e.target.value.trim().toLowerCase();let any=false,head,shown;
+for(const el of $("#view-faq main").children){if(el.tagName==="H2"){head=el;el.hidden=true}else if(el.tagName==="DETAILS"){const ok=el.textContent.toLowerCase().includes(k);el.hidden=!ok;if(ok){any=true;head.hidden=false}}}
+$("#none").hidden=any};
+$("#f").onsubmit=async ev=>{ev.preventDefault();const f=ev.target,s=$("#s"),b=f.querySelector("button");let bad;
+for(const[el,ok,msg]of[[f.n,f.n.value.trim(),"Enter your name."],[f.e,/^\S+@\S+\.\S+$/.test(f.e.value),"Enter a valid email."],[f.m,f.m.value.trim().length>=10,"Write at least 10 characters."]]){el.nextElementSibling.textContent=ok?"":msg;el.setAttribute("aria-invalid",!ok);if(!ok)bad??=el}
+if(bad)return bad.focus();b.disabled=true;s.textContent="Sending...";
+try{const r=await fetch("https://formsubmit.co/ajax/"+CONFIG.EMAIL,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({...Object.fromEntries(new FormData(f)),_subject:"TRAILMARK review"})});
+const j=await r.json();if(!r.ok||String(j.success)!=="true")throw 0;f.reset();s.textContent="Thank you. Your message has been sent."}
+catch{s.innerHTML=`Your message was not sent. <a href="mailto:${CONFIG.EMAIL}?body=${encodeURIComponent(f.m.value)}">Email us instead</a>`}b.disabled=false};
+
+
+
+/* ROPE + POSTER (Verlet, 18 nodes) */
+const PHOTOS={kunal:"assets/kunal.jpg",aditya:"assets/aditya.jpg",gaurav:"assets/gaurav.jpg"}; /* put image URLs / data URIs here */
+document.querySelectorAll(".ph").forEach(p=>{const u=PHOTOS[p.dataset.k];if(u){p.querySelector("img").src=u;p.classList.add("has")}});
+(()=>{const cv=$("#ropeCanvas"),cx=cv.getContext("2d"),po=$("#poster"),W=140,N=innerWidth<900?10:13,AX=70,G=.45,F=.96;
+let H=innerHeight,RL=innerWidth<900?9:15,open=false,drag=false,y0=0,hint=true,dpr=Math.min(devicePixelRatio||1,2);
+const fit=()=>{H=innerHeight;RL=innerWidth<900?9:15;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0)};fit();addEventListener("resize",fit);
+const P=Array.from({length:N},(_,i)=>({x:AX,y:i*RL,ox:AX,oy:i*RL}));const L=P[N-1];
+const isH=(p,i)=>i===N-1&&drag;
+const sim=()=>{for(let i=1;i<N;i++){const p=P[i];if(isH(p,i))continue;const vx=(p.x-p.ox)*F,vy=(p.y-p.oy)*F;p.ox=p.x;p.oy=p.y;p.x=Math.max(10,Math.min(130,p.x+vx));p.y+=vy+G}
+for(let k=0;k<6;k++)for(let i=0;i<N-1;i++){const a=P[i],b=P[i+1],dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||.001,f=(RL-d)/d*.5,ox=dx*f,oy=dy*f;
+if(i>0&&!isH(a,i)){a.x-=ox;a.y-=oy}if(!isH(b,i+1)){b.x+=ox;b.y+=oy}}};
+const draw=()=>{const c=open?"#f59e0b":"#0B3D1E";cx.clearRect(0,0,W,H);cx.fillStyle=open?"#f59e0b":"#0B3D1E";cx.beginPath();cx.arc(AX,4,9,0,7);cx.fill();
+cx.beginPath();cx.moveTo(P[0].x,P[0].y);for(let i=1;i<N-1;i++)cx.quadraticCurveTo(P[i].x,P[i].y,(P[i].x+P[i+1].x)/2,(P[i].y+P[i+1].y)/2);cx.lineTo(L.x,L.y);
+cx.strokeStyle=c;cx.lineWidth=4;cx.lineCap="round";cx.stroke();cx.fillStyle=open?"#f59e0b":"#0B3D1E";cx.strokeStyle="#fff";cx.lineWidth=2;cx.beginPath();cx.roundRect(L.x-10,L.y-4,20,32,10);cx.fill();cx.stroke();
+cx.fillStyle="#FDB813";cx.beginPath();cx.arc(L.x,L.y+12,3.5,0,7);cx.fill();
+if(hint&&!open){cx.font="800 11px Outfit,sans-serif";cx.textAlign="center";cx.fillStyle="#0B3D1E";cx.fillText("TEAM",L.x,L.y+50+Math.sin(performance.now()/300)*3)}};
+let raf;const loop=()=>{sim();draw();raf=requestAnimationFrame(loop)};loop();
+const pos=e=>{const t=e.touches?(e.touches[0]||e.changedTouches[0]):e,r=cv.getBoundingClientRect();return{x:t.clientX-r.left,y:t.clientY-r.top}};
+const near=p=>Math.hypot(p.x-L.x,p.y-(L.y+12))<56;
+const set=v=>{open=v;hint=false;po.classList.toggle("open",v);po.toggleAttribute("inert",!v);po.setAttribute("aria-hidden",!v);if(v)$("#px").focus({preventScroll:true})};
+const kick=()=>P.forEach((p,i)=>{if(i)p.ox-=Math.sin(i*.5)*9});
+const down=e=>{const p=pos(e);if(near(p)){drag=true;y0=L.y;document.documentElement.style.cursor="grabbing"}};
+const move=e=>{const p=pos(e);if(!drag){document.documentElement.style.cursor=near(p)?"pointer":"";return}
+if(e.cancelable)e.preventDefault();L.x=Math.max(15,Math.min(125,p.x));L.y=Math.max(120,Math.min(H-60,p.y));L.ox=L.x;L.oy=L.y;
+if(!open&&p.y>y0){po.style.transition="none";po.style.transform=`translateY(${-100+Math.min(18,(p.y-y0)*.12)}%)`}};
+const up=()=>{if(!drag)return;drag=false;document.documentElement.style.cursor="";const d=L.y-y0;po.style.transition="";po.style.transform="";
+if(d>50||Math.abs(d)<8)set(!open);kick()};
+let lt=0;const M=f=>e=>{if(Date.now()-lt>900)f(e)},T=f=>e=>{lt=Date.now();f(e)};
+addEventListener("mousedown",M(down));addEventListener("mousemove",M(move));addEventListener("mouseup",M(up));
+addEventListener("touchstart",T(down),{passive:true});addEventListener("touchmove",T(move),{passive:false});addEventListener("touchend",T(up));
+document.querySelectorAll("[data-team]").forEach(a=>a.onclick=e=>{e.preventDefault();set(!open);kick()});
+$("#px").onclick=()=>{set(false);kick()};addEventListener("keydown",e=>{if(e.key==="Escape"&&open){set(false);kick()}});
+document.addEventListener("visibilitychange",()=>{if(document.hidden)cancelAnimationFrame(raf);else loop()})})();
+</script></body></html>
